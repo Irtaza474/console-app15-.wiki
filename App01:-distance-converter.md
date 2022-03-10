@@ -89,8 +89,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. We can add robust GUI to make it user freindly.
+2. Desktop version of an app.
+3. Website version of the application.
+4. It can be improved to calculate every kind of measurement such as weight, volume etc.
+5. All kinds of conversions can be provided, not limited to only 6 units.
