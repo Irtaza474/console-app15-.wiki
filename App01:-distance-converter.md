@@ -49,12 +49,12 @@ One Sample Conversion with valid data
 ![Screen Shot]
 
 
-![Screen Shot]![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/311121d1bfe9184b3c20ccf301a52b4d72f793d7/ConsoleAppProject/App01/UnitConverter/1.png)
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/311121d1bfe9184b3c20ccf301a52b4d72f793d7/ConsoleAppProject/App01/UnitConverter/1.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-(https://github.com/Irtaza474/console-app15-/blob/311121d1bfe9184b3c20ccf301a52b4d72f793d7/ConsoleAppProject/App01/UnitConverter/3.png)
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/311121d1bfe9184b3c20ccf301a52b4d72f793d7/ConsoleAppProject/App01/UnitConverter/3.png)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
