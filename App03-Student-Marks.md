@@ -3,14 +3,14 @@
 The first version of this application will allow a tutor to enter a single mark of each of a list of students and it will convert that mark into a grade.  The application will then be able to calculate simple statistics and also calculate and display a student grade profile.
 ## Basic Features
 1. Output and display an application heading
-![Screen Shot] (https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(2).png)
+![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(2).png)
 2. Input a single mark for each of at least 10 students
-![Screen Shot] (https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(3).png)
+ ![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(3).png)
 3. Display a list of the students together with their mark and their grade
-(https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(4).png)
+![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(4).png)
 ## Advanced Features
 4. Calculate and display the mean mark, the minimum mark and the maximum mark
-   ![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Test%20(1).png)
+   ![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Test%20(1).png)
 5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
 ## Outstanding Features
 6. A Mobile phone version of the App which can save, open and edit the student and their marks
@@ -41,8 +41,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing ![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Test%20(2).png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. GUI can be improved.
+2. Desktop App can be made.
+3. Database can be added for storing hot data instead of volatile data.
+4. Full stack application can be made using frontend, backend and database.
+5. More functionalities such as graphs, charts can be added using Tableau and Python.
