@@ -4,9 +4,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Basic Features
 1. Output and display an application heading
 2. Input a single mark for each of at least 10 students
+![Screen Shot] (https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(2).png)
 3. Display a list of the students together with their mark and their grade
-![Screen Shot] https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(2).png
-![Screen Shot]
+![Screen Shot] (https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(3).png)
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(4).png)
 ## Advanced Features
 4. Calculate and display the mean mark, the minimum mark and the maximum mark
 5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
