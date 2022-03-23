@@ -7,9 +7,10 @@ The first version of this application will allow a tutor to enter a single mark 
 2. Input a single mark for each of at least 10 students
 ![Screen Shot] (https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(3).png)
 3. Display a list of the students together with their mark and their grade
-![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(4).png)
+(https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(4).png)
 ## Advanced Features
 4. Calculate and display the mean mark, the minimum mark and the maximum mark
+   ![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Test%20(1).png)
 5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
 ## Outstanding Features
 6. A Mobile phone version of the App which can save, open and edit the student and their marks
@@ -36,7 +37,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App03/Irtaza/App03/Console%20(1).png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
