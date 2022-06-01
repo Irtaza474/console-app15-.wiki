@@ -80,7 +80,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
  04| Underweight max | height = 1.525, weight = 42.1 | BMI = 17 | 18 |the answer is not same as expected result  |
  05| Underweight max | height = 6'1 weight = 8 stone 4 pounds | BMI = 16 |15 | the answer is different |
  06| Underweight max | height = 5 feet, weight = 7 stones | BMI = 17 | 19 |the answer is not same as expected result  |
- 07| healthy | height = 5 feet,4 inches weight = 8 stones | BMI = 17 | 19 |the answer is not same as expected result but is healthy.|
+ 07| healthy | height = 5 feet,8 inches weight = 9 stones | BMI = 19| 19 |the expected result is the same|
+ 08| healthy | height = 1.72 = 65kg | BMI = 20 | 21 |the answer is not the same expected result.|
+ 09| healthy | height = 1.60 = 55kg | BMI = 18 | 21 |the answer is not same as expected result but is healthy.|
+ 10| healthy | height = 1.30 weight = 48 kg | BMI = 20 | 28 |the answer is not same as expected result but is overweight.|
 
 
 
