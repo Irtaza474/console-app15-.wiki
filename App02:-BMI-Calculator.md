@@ -44,9 +44,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Design
 ### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/UML.png)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/UML%20class.jpeg)
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -57,15 +57,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Caculator](ConsoleAppProject/App02/BMICalculator/Screenshot212.png)    
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/Screenshot%20(212).png)  
 
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/Screenshot%20(213).png)
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
+
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/Screenshot%20(214).png)
+
+![Screen Shot](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App02/BMICalculator/Screenshot%20(215).png)
+
+
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
