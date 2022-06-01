@@ -75,7 +75,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 | its the same  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |18  | its same result |
+ 03| Underweight max | height = 1.525, weight = 44.1 | BMI = 16 |18 | the answer is different |
+ 04| Underweight max | height = 1.525, weight = 42.1 | BMI = 17 | 18 |the answer is not same as expected result  |
+ 05| Underweight max | height = 6'1 weight = 8 stone 4 pounds | BMI = 16 |15 | the answer is different |
+ 06| Underweight max | height = 5 feet, weight = 7 stones | BMI = 17 | 19 |the answer is not same as expected result  |
+ 07| healthy | height = 5 feet,4 inches weight = 8 stones | BMI = 17 | 19 |the answer is not same as expected result but is healthy.|
+
+
+
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
