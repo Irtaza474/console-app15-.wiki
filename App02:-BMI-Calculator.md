@@ -88,6 +88,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
  12|overweight | height = 1.72 = 85kg | BMI = 27 | 28 |the answer is not the same expected result but is overweight.|
  13| overweight| height = 1.60 = 73kg | BMI = 18 | 21 |the answer is not same as expected result but is healthy.|
  14| overweight | height = 1.40 weight = 48 kg | BMI = 20 | 28 |the answer is not same as expected result but is overweight.|
+ 15| obese | height = 5 feet,2 inches weight = 11 stones | BMI = 26| 20 |the expected result is not the same as actual result|
+ 12|obese | height = 1.52 = 75kg | BMI = 27 | 28 |the answer is not the same expected result but is overweight.|
+ 13| obese| height = 1.60 = 73kg | BMI = 18 | 21 |the answer is not same as expected result but is healthy.|
+ 14| obese | height = 1.40 weight = 48 kg | BMI = 20 | 28 |the answer is not same as expected result but is overweight.|
+
 
 
 
