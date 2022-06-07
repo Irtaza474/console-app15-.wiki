@@ -28,19 +28,26 @@ The user can:-
 11. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+*https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/usecase%20diagram.png*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/SocialNetwork1.png)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%203.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%204.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%205.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%206.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%207.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%208.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%209.png
+https://github.com/Irtaza474/console-app15-/blob/master/ConsoleAppProject/App04/Screenshots/Screenshot%201.png
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1.	Multi User System
+2.	Allow users to create individual accounts
+3.	Photos upload dynamically by code
+4.	An Admin Dashboard
+5.	Allow users to add other users as friends
 
